@@ -1,0 +1,25 @@
+*{ 
+    padding: 0;
+    margin: 0;
+}
+header{
+    background-color: aqua;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    margin: auto;
+    padding: 10px 0;
+    max-width: 2000px;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 10px;
+}
+
+ul li a{
+    text-decoration: none;
+}
