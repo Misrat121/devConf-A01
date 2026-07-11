@@ -1,9 +1,21 @@
 *{ 
     padding: 0;
     margin: 0;
+
+      font-family: "Open Sans", sans-serif;
 }
-header{
-    background-color: aqua;
+
+
+/*Common Button*/
+
+.common-btn{
+    background-color: #2563EB;
+    padding: 10px 5px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 12px;
+    color: white;
+    border: none;
 }
 nav{
     display: flex;
@@ -17,9 +29,35 @@ ul{
     display: flex;
     justify-content: space-between;
     list-style: none;
-    gap: 10px;
+    gap: 15px;
 }
 
 ul li a{
     text-decoration: none;
+    justify-content: center;
 }
+
+
+.hero-banner{
+    background-image: url(./assets/banner.jpg);
+   height: 100vh;
+   background-position: center;
+}
+.banner-btn{
+    background-color: #2563EB;
+    padding: 20px 40px;
+   
+    font-weight: bold;
+    font-size: 12px;
+    color: white;
+    border: none;
+    margin-top: 300px;
+}
+
+ 
+  .heading-decoration{
+    color: antiquewhite;
+    text-align: center;
+   margin-top: 20px;
+}
+
